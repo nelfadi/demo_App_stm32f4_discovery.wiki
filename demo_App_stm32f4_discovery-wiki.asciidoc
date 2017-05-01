@@ -1,0 +1,3 @@
+Welcome to the demo_App_stm32f4_discovery wiki!
+
+Import the project into Eclipse. It should build without errors or warning in Debug and Release mode.
